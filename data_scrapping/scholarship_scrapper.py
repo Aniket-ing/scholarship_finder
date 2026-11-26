@@ -108,7 +108,7 @@ def deep_scrape_scholarships():
                 "grants": 1,
                 "gpa": extract_gpa(full_text),
                 "course": normalize_terms(full_text, COURSE_ALIASES), 
-                "deadline": datetime.now(timezone.utc), # Defaults to current date; replace with parsed date if available
+                "deadline": datetime.now(timezone.utc), # Defaults to current date; 
                 "apply_link": apply_link,
                 "company": SYSTEM_COMPANY_ID,
                 "created_by": SYSTEM_USER_ID,
